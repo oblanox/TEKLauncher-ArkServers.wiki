@@ -187,32 +187,6 @@ I knew it wasn’t the end. But now I waited. Like the Overseer. Maybe now — I
 
 > *And if anyone ever comes — I’ll tell them. How the station melted. How the tribes fell. And how one day the night never came.*
 ---
-# ✦ CHAPTER III — THE DECLINE
-
-> *"Sometimes I felt like the entire station was living on a last breath. As if any second now… it’d all end. But no. It never did. It just got hotter."*
-> Engineer Niobe
-
-I was a water engineer on Island Station. Well, more like a plumber, to be honest. There were four of us: me, Rufus — the lead on power systems, Laura — she called herself a diplomat though mostly just argued with everyone, and Keir — a hunter and butcher. Not family, not a tribe, not even an alliance. Just four people surviving in a dead world.
-
-We lived in a place we jokingly called Pompeii. Because it creaked, melted, and sagged like it was constantly waiting for disaster. But we hung on. Set traps, ran pipes, swapped filters on water pumps. Treated survival like a game. Until it got too hot.
-
-It started with shorter nights. Then nights vanished altogether. One evening we went to sleep — and woke up in hell. Light like welding arcs. Everything crackled, glowed, burned. The grass, the walls, even water shimmered like it had been heated white-hot.
-
-Rufus died first. He’d gone to check the generator. We found him in the morning — skin like parchment, eyes glassy like he’d tried to understand why the thermometer had gone past 80.
-
-Laura went silent. Sat against the wall scratching at the stone. At first we thought it was the heat. Then we realized — she wasn’t really here anymore. Not mentally. Keir and I tried to hold on. I fixed pipes, he hunted. Though honestly — no one had much appetite left.
-
-One day Keir and I decided to climb — back up the mountain where we used to live, near the dome. To take our Pteras and fly. See if any old locks had opened, any new beacons lit. Everything shook. The station’s plating was melting in places. Thank the Gods we knew this place — unlike the Raggeds, the tribe nearby. They’d burned in their thatch huts long ago. Then Keir asked:
-
-> — Niobe, do you remember why we even came here in the first place?
-
-I didn’t answer. Didn’t know. Maybe because there was water somewhere below. Or a promise of a new life. Or someone once hit “recreate.” Maybe just because there was nowhere else to go.
-
-I haven’t seen Keir since. He went up. I stayed. With Laura. And on that night — or rather, the day that became night — everything went… silent. Even the heat stopped burning. Just — silence.
-
-I knew it wasn’t the end. But now I waited. Like the Overseer. Maybe now — I was the Overseer too. Or one of those who still remembers.
-
-> *And if anyone ever comes — I’ll tell them. How the station melted. How the tribes fell. And how one day the night never came.*
 
 # ✦ CHAPTER IV — ZODIAC
 
