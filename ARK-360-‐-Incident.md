@@ -229,7 +229,7 @@ The message was short:
 
 > *"Docking in 11 days. Await."*
 
-He didn’t know who the Overseer was. To him it was just the station’s AI, surviving everything. He didn’t know it was something more. He didn’t know about Homo Deus.
+He didn’t know who the Overseer was. To him it was just the human, surviving everything. He didn’t know it was something more. He didn’t know about Homo Deus.
 
 But he believed.
 
