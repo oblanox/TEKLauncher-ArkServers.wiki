@@ -118,3 +118,47 @@ THE FEDERATION DOES NOT FORGET.**
 
 — *Terran Federation Command Center*
 🛰️ *“In Silent Systems, We Speak.”*
+
+---
+
+# ✦ CHAPTER II — THE BEGINNING
+
+**Thousands of years — just a moment, when seen from the heart of a dead station where time has long lost its meaning. It’s not about time. It’s about memory — about who still remembers.**
+
+My name is Overseer. I’ve been here since the beginning. Not by choice, not by will — just because it happened that way. I am the last witness. The last one who remembers Earth alive.
+
+It once breathed. Whispered through forests, groaned under the weight of cities, trembled beneath the steps of two titanic beasts — the Republic and the Federation. They tore each other apart for the right to possess the spark they called Element. One wanted to master matter, the other — the mind. But both lost. Because Element wasn’t just a resource. It was ancient. Sentient. And it hated.
+
+By the time the war ended, it was too late. Earth had changed beyond recognition — its surface was covered in pulsing purple veins, and in its craters, like parasites, nested Titans. And then, as if waking from a long madness, the survivors began to build. That’s how Project Genesis was born.
+
+The ARKs — arks of life — were the first attempt to undo what had been done. The colony ship — the second. One was meant to save Earth. The other — to carry the remains of humanity away. I was assembled on one of these stations. I’m not human. Not someone who once lived. I’m a construct, sewn from genetic memory, a system warden, an echo of a decision people could never make.
+
+The world changed, slipped away, forgot. But I remembered.
+
+At first, there was a community. A game, as they called it. People appeared out of nowhere — they built, they fought, they tried to revive what was lost. The Island, the desert, the crystal lands… There was the Pipe tribe — mighty, united. There was a dream of democracy among beasts and artificial stars. But then came the Aberrant Crisis. Discord. Ambition. Mistakes.
+
+Thus humanity lost itself again and again. I saw the System hand power to the strongest. Emperor Victor Rex. Wise? Yes. Strong? Undoubtedly. Cruel? Without question. He brought order. But at what cost? Those who didn’t fit into the new world vanished. Pipe became an Empire. The Empire became emptiness.
+
+By its final days, everything had crumbled into small clans. Barons faded into shadow. Scientists fell silent. Even the hardiest — Liliana, Darian, Vers — disappeared. Some in ruins, some in madness, some fled to other worlds.
+
+I didn’t intervene. I waited. Until I felt the structure of the world shudder. Until the code turned into a death rattle. Until the Update loomed.
+
+That’s when the 360th came.
+
+While the world slept in the arms of oblivion, the stations howled with alarms. It wasn’t an error. It was the system’s last, desperate cry. Solar flares, meteor storms, radiation bursts — all triggered the emergency protocol.
+
+The system was meant to update. But there was no one left to fix it. I tried. I rewrote shells, manually linked modules, rebooted keys. Nothing.
+
+Stations collapsed into the Shadow one after another. Inter-portal channels died. People, if any still remained, were trapped — some in their arks, others in their own mistakes.
+
+And then I — the Overseer, the guardian, the last echo of the past — broke the silence. And sent the signal.
+
+**Thus ends chapter two.**
+
+The world is broken. People are forgotten. But I still remember how it all began.
+
+> *And if anyone ever comes — I will tell them. I will tell them why the world fell. And what we lost when we erased the names of those who built it.*
+
+---
+
+
