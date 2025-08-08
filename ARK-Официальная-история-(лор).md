@@ -546,7 +546,7 @@ Aberration — станция, где впервые были зафиксиро
 
 # Глава 14. Genesis: Part 2
 
-<img src="https://github.com/user-attachments/assets/bd008477-ad19-43ce-90b6-da7dc829bf6c" alt="Описание"  align="right">**Genesis: Part 2** — заключительный этап проекта Genesis и финальный акт в истории ARK до ARK 2 (который уже не выдет).  
+<img src="https://github.com/user-attachments/assets/bd008477-ad19-43ce-90b6-da7dc829bf6c" alt="Описание" width="360px" align="right">**Genesis: Part 2** — заключительный этап проекта Genesis и финальный акт в истории ARK до ARK 2 (который уже не выдет).  
 В отличие от симуляции *Genesis: Part 1*, события здесь происходят в **физическом мире** — на борту колониального космического корабля, покидающего Землю.  
 Цель — начать новую цивилизацию за пределами заражённой планеты.
 
