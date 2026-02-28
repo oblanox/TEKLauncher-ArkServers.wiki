@@ -1,3 +1,7 @@
+# Preambula
+
+> In the future, I will rewrite the text from AI slang to literary language. The text was not written by AI; however, I inserted my notes into it, and it was rewritten by AI. Therefore, I ask you not to consider it as generated content, but as written and rephrased from my rough drafts.
+
 # Chapter 1. The Element War
 
 <img src="https://github.com/user-attachments/assets/2c208136-55d9-484a-9b59-0a5cda97e06c" alt="Description" align="left">
